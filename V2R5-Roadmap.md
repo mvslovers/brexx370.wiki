@@ -3,6 +3,7 @@ The focus in this version is on maintenance and bug fixing. Nevertheless, we wil
 
 - [ ] implement `mtt()` function - read master trace table
 - [ ] reworking mtt/fss automatic update to use ECB
+- [ ] reworking `rac*()` functions
 - [ ] implement `ADDRESS CONSOLE`, to interact with the MVS console
 - [ ] implement `ADDRESS COMMAND "CP ...`, to interact with the underlying CP (VM/CP or HERCULES)
 - [ ] implement `outtrap()` function 
