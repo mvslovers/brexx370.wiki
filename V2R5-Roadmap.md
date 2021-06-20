@@ -4,10 +4,12 @@ The focus in this version is on maintenance and bug fixing. Nevertheless, we wil
 
 - [x] implement FSS automatic update feature
 - [x] implement new `ENQ()`and `DEQ()` functions, to handle MVS enqueues
-- [x] support for `ADDRESS ISPEXEC` 
+- [x] implement `ADDRESS ISPEXEC` 
+- [ ] implement writing SMF type 242 records and start & end of BREXX
+- [ ] implement new `PUTSMF()` function, to provide a raw sms writing function
 - [ ] implement new `MTT()` function - read master trace table
-- [ ] reworking mtt/fss automatic update to use ECB
-- [ ] reworking `RAC*()` functions
+- [ ] rework of mtt/fss automatic update to use ECB
+- [ ] rework of `RAC*()` functions
 - [ ] implement `ADDRESS CONSOLE`, to interact with the MVS console
 - [ ] implement `ADDRESS COMMAND "CP ...`, to interact with the underlying CP (VM/CP or HERCULES)
 - [ ] implement `OUTTRAP()` function 
