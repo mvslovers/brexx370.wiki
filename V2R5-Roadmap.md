@@ -2,6 +2,7 @@ The focus in this version is on maintenance and bug fixing. Nevertheless, we wil
 
 
 - [ ] implement `mtt()` function - read master trace table
+- [x] implement FSS automatic update feature
 - [ ] reworking mtt/fss automatic update to use ECB
 - [ ] reworking `rac*()` functions
 - [ ] implement `ADDRESS CONSOLE`, to interact with the MVS console
