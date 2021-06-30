@@ -1,7 +1,3 @@
-The focus in this version is on maintenance and bug fixing. Nevertheless, we will also implement one or two new features. Feel free to bring in your own wishes and ideas. Just create an issue for it.
-
-
-
 - [x] implement FSS automatic update feature
 - [x] implement `ENQ()`and `DEQ()` functions - handle MVS enqueues
 - [x] implement `ADDRESS ISPEXEC` 
@@ -21,9 +17,8 @@ The focus in this version is on maintenance and bug fixing. Nevertheless, we wil
 - [x] implement `ÌMPORT(FQDSN)` to call a function from a full qualified dataset name
 
 - [ ] implement writing SMF type 242 records and start & end of BREXX 
-      <br>welcher Inhalt: 
-        <br>start: Zeit (TIME('L')); USERID; EXECNAME; 
-        <br>end:   Zeit (TIME('L')); USERID; EXECNAME; INSTRUCTION COUNT;   
+        <br>start: TIME('L'); USERID; EXECNAME; 
+        <br>end:   TIME('L'); USERID; EXECNAME; INSTRUCTION COUNT;   
 - [ ] implement `ADDRESS COMMAND "CP ...`, to interact with the underlying CP (VM/CP or HERCULES)
       <br> - protect systemCP with RAKF FACILITY BRXCPAUTH READ
       <br> + DOCU: HERCULES OPTIONS 
