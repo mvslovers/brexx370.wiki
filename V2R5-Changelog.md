@@ -1,38 +1,38 @@
-- [x] implement FSS automatic update feature
-- [x] implement `ENQ()`and `DEQ()` functions - handle MVS enqueues
-- [x] implement `ADDRESS ISPEXEC` 
-- [x] implement `PUTSMF(rty, data)` function - write raw data to sms record - *rakf protected*
-- [x] implement `CONSOLE(cmd)` function      - executes console commands - *rakf protected*
-- [x] implement `MTT()` function             - read master trace table - *rakf protected*
-- [x] implement `OUTTRAP()` function
-- [x] implement `RACCHECK(class, profile, attribute)` 
-- [x] implement `SYSVAR(SYSRACF)` and `SYSVAR(SYSRAKF)` 
-- [x] implement `SYSVAR(SYSNODE)`
-- [x] implement `SYSVAR(SYSAUTH)` 
-- [x] implement `SYSVAR(SYSCP)`
-- [x] implement `SYSVAR(SYSCPLVL)`
-- [x] implement `MVSVAR(CPU)`
-- [x] implement `MVSVAR(CPUS)`
-- [x] implement `MVSVAR(SYSOPSYS)`
-- [x] implement `MVSVAR(SYSNJVER)`
-- [x] implement `ÌMPORT(FQDSN)` function - explicit import procedure from a full qualified dataset name
+### DONE
 
+- [x] FSS automatic update feature
+- [x] `ADDRESS ISPEXEC`  - interface to Wally´s ISPF 
+- [x] `ENQ()`, `DEQ()`   - handle MVS enqueues
+- [x] `PUTSMF()`         - write raw data to sms record -- **_rakf protected_**
+- [x] `CONSOLE()`        - executes console commands    -- **_rakf protected_**
+- [x] `MTT()`            - read master trace table      -- **_rakf protected_**
+- [x] `OUTTRAP()`        - capture output from tso
+- [x] `RACCHECK()`       - check RAKF profiles 
+- [x] `ÌMPORT(FQDSN)`    - explicit import procedure from a full qualified dataset name
+- [x] `SYSVAR(SYSRACF)`  - check if RAKF available
+- [x] `SYSVAR(SYSRAKF)`  - check if RAKF available
+- [x] `SYSVAR(SYSNODE)`  - NJE node id
+- [x] `SYSVAR(SYSAUTH)`  - check if authorized
+- [x] `SYSVAR(SYSCP)`    - check CP name
+- [x] `SYSVAR(SYSCPLVL)` - check CP level
+- [x] `MVSVAR(CPU)`      - check CPU type
+- [x] `MVSVAR(CPUS)`     - check number of CPUs
+- [x] `MVSVAR(SYSOPSYS)` - check OS level
+- [x] `MVSVAR(SYSNJVER)` - check NJE level
+
+### TODO
 - [ ] implement writing SMF type 242 records and start & end of BREXX 
         <br>start: TIME('L'); USERID; EXECNAME; 
         <br>end:   TIME('L'); USERID; EXECNAME; INSTRUCTION COUNT;   
-- [ ] implement `ADDRESS COMMAND "CP ...`, to interact with the underlying CP (VM/CP or HERCULES) - *rakf protected*
+- [ ] implement `ADDRESS COMMAND "CP ...`, to interact with the underlying CP (VM/CP or HERCULES) -- **_rakf protected_**
       <br> - protect systemCP with RAKF FACILITY BRXCPAUTH READ
       <br> + DOCU: HERCULES OPTIONS 
 + [ ] DOKU MVSVAR (CP STUFF)  
 - [ ] check functions needed to be protected
 + [ ] change build process to ship authorized version only
 
-eventually
+### OPEN MINDED
 
-- [ ] implement `ADDRESS CONSOLE`, to interact with the MVS console
-      <br> - use `CONSOLE()` function as base for this implementation
-      <br> - protect this functionality via RAKF FACILITY BRXCONSAUTH READ
-- [ ] rework of mtt/fss automatic update to use ECB
-- [ ] collect all new functions / variables to be documented
+- [ ] change `CONSOLE()` to `ADDRESS CONSOLE`
 - [ ] change build process; ideas: xmi vs aws; build from git; missing build steps (research);
-
+- [ ] rework of mtt/fss automatic update to use ECB
