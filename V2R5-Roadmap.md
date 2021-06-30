@@ -3,13 +3,22 @@ The focus in this version is on maintenance and bug fixing. Nevertheless, we wil
 
 
 - [x] implement FSS automatic update feature
-- [x] implement new `ENQ()`and `DEQ()` functions, to handle MVS enqueues
+- [x] implement `ENQ()`and `DEQ()` functions - handle MVS enqueues
 - [x] implement `ADDRESS ISPEXEC` 
-- [x] implement new `PUTSMF(RTY,DATA)` function, to provide a raw sms writing function
-- [x] implement new `MTT()` function - read master trace table
+- [x] implement`PUTSMF(rty, data)` function  - write raw data to sms record
+- [x] implement `MTT()` function             - read master trace table
 - [x] implement `OUTTRAP()` function
 - [x] implement `RACCHECK(class, profile, attribute)` 
 - [x] implement `SYSVAR(SYSRACF)` and `SYSVAR(SYSRAKF)` 
+- [x] implement `SYSVAR(SYSNODE)`
+- [x] implement `SYSVAR(SYSAUTH)` 
+- [x] implement `SYSVAR(SYSCP)`
+- [x] implement `SYSVAR(SYSCPLVL)`
+- [x] implement `MVSVAR(CPU)`
+- [x] implement `MVSVAR(CPUS)`
+- [x] implement `MVSVAR(SYSOPSYS)`
+- [x] implement `MVSVAR(SYSNJVER)`
+- [x] implement `ÌMPORT(FQDSN)` to call a function from a full qualified dataset name
 
 - [ ] implement writing SMF type 242 records and start & end of BREXX 
       <br>welcher Inhalt: 
@@ -27,8 +36,6 @@ eventually
 - [ ] implement `ADDRESS CONSOLE`, to interact with the MVS console
       <br> - use `CONSOLE()` function as base for this implementation
       <br> - protect this functionality via RAKF FACILITY BRXCONSAUTH READ
-- [ ] support for calling full qualified rexx functions in your script. e.g. `CALL 'HLQ.REXX.PS'` or `CALL 'HLQ.REXX.PO(MEMBER)'`
-      <br> - `EXEC`
 - [ ] rework of mtt/fss automatic update to use ECB
 - [ ] collect all new functions / variables to be documented
 - [ ] change build process; ideas: xmi vs aws; build from git; missing build steps (research);
