@@ -15,4 +15,6 @@ The focus in this version is on maintenance and bug fixing. Nevertheless, we wil
 
 - [ ] rework of mtt/fss automatic update to use ECB
 - [ ] rework of `RAC*()` functions
+      - removing raclogin and racstatus (should be replaced by `SYSVAR(SYSRACF)`
+
 
