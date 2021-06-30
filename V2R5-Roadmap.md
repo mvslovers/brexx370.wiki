@@ -9,26 +9,26 @@ The focus in this version is on maintenance and bug fixing. Nevertheless, we wil
 - [x] implement new `MTT()` function - read master trace table
 - [x] implement `OUTTRAP()` function
 - [ ] implement writing SMF type 242 records and start & end of BREXX 
-      - welcher Inhalt: 
-        start: Zeit (TIME('L')); USERID; EXECNAME; 
-        end:   Zeit (TIME('L')); USERID; EXECNAME; INSTRUCTION COUNT;   
+      <br>welcher Inhalt: 
+        <br>start: Zeit (TIME('L')); USERID; EXECNAME; 
+        <br>end:   Zeit (TIME('L')); USERID; EXECNAME; INSTRUCTION COUNT;   
 - [ ] implement `ADDRESS COMMAND "CP ...`, to interact with the underlying CP (VM/CP or HERCULES)
-      - protect systemCP with RAKF FACILITY BRXCPAUTH READ
-      + DOCU: HERCULES OPTIONS 
+      <br> - protect systemCP with RAKF FACILITY BRXCPAUTH READ
+      <br> + DOCU: HERCULES OPTIONS 
 + [ ] DOKU MVSVAR (CP STUFF)  
 - [ ] rework of `RAC*()` functions
-      - removing `RACLOGIN()` and `RACSTATUS` (should be replaced by `SYSVAR(SYSRACF)`
-      - completing `RACCHECK(CLASS,NAME,TYPE)`
+      <br> - removing `RACLOGIN()` and `RACSTATUS` (should be replaced by `SYSVAR(SYSRACF)`
+      <br> - completing `RACCHECK(CLASS,NAME,TYPE)`
 - [ ] check functions needed to be protected
 + [ ] change build process to ship authorized version only
 
 eventually
 
 - [ ] implement `ADDRESS CONSOLE`, to interact with the MVS console
-      - use `CONSOLE()` function as base for this implementation
-      - protect this functionality via RAKF FACILITY BRXCONSAUTH READ
+      <br> - use `CONSOLE()` function as base for this implementation
+      <br> - protect this functionality via RAKF FACILITY BRXCONSAUTH READ
 - [ ] support for calling full qualified rexx functions in your script. e.g. `CALL 'HLQ.REXX.PS'` or `CALL 'HLQ.REXX.PO(MEMBER)'`
-      - `EXEC`
+      <br> - `EXEC`
 - [ ] rework of mtt/fss automatic update to use ECB
 - [ ] collect all new functions / variables to be documented
 - [ ] change build process; ideas: xmi vs aws; build from git; missing build steps (research);
