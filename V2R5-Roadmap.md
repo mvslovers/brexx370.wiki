@@ -8,6 +8,9 @@ The focus in this version is on maintenance and bug fixing. Nevertheless, we wil
 - [x] implement new `PUTSMF(RTY,DATA)` function, to provide a raw sms writing function
 - [x] implement new `MTT()` function - read master trace table
 - [x] implement `OUTTRAP()` function
+- [x] implement `RACCHECK(class, profile, attribute)` 
+- [x] implement `SYSVAR(SYSRACF)` and `SYSVAR(SYSRAKF)` 
+
 - [ ] implement writing SMF type 242 records and start & end of BREXX 
       <br>welcher Inhalt: 
         <br>start: Zeit (TIME('L')); USERID; EXECNAME; 
@@ -16,9 +19,6 @@ The focus in this version is on maintenance and bug fixing. Nevertheless, we wil
       <br> - protect systemCP with RAKF FACILITY BRXCPAUTH READ
       <br> + DOCU: HERCULES OPTIONS 
 + [ ] DOKU MVSVAR (CP STUFF)  
-- [ ] rework of `RAC*()` functions
-      <br> - removing `RACLOGIN()` and `RACSTATUS` (should be replaced by `SYSVAR(SYSRACF)`
-      <br> - completing `RACCHECK(CLASS,NAME,TYPE)`
 - [ ] check functions needed to be protected
 + [ ] change build process to ship authorized version only
 
