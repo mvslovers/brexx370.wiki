@@ -1,9 +1,9 @@
 - [x] implement FSS automatic update feature
 - [x] implement `ENQ()`and `DEQ()` functions - handle MVS enqueues
 - [x] implement `ADDRESS ISPEXEC` 
-- [x] implement `PUTSMF(rty, data)` function - write raw data to sms record *needs authorization*
-- [x] implement `CONSOLE(cmd)` function      - executes console commands *needs authorization*
-- [x] implement `MTT()` function             - read master trace table *needs authorization*
+- [x] implement `PUTSMF(rty, data)` function - write raw data to sms record - *rakf protected*
+- [x] implement `CONSOLE(cmd)` function      - executes console commands - *rakf protected*
+- [x] implement `MTT()` function             - read master trace table - *rakf protected*
 - [x] implement `OUTTRAP()` function
 - [x] implement `RACCHECK(class, profile, attribute)` 
 - [x] implement `SYSVAR(SYSRACF)` and `SYSVAR(SYSRAKF)` 
@@ -20,7 +20,7 @@
 - [ ] implement writing SMF type 242 records and start & end of BREXX 
         <br>start: TIME('L'); USERID; EXECNAME; 
         <br>end:   TIME('L'); USERID; EXECNAME; INSTRUCTION COUNT;   
-- [ ] implement `ADDRESS COMMAND "CP ...`, to interact with the underlying CP (VM/CP or HERCULES) *needs authorization*
+- [ ] implement `ADDRESS COMMAND "CP ...`, to interact with the underlying CP (VM/CP or HERCULES) - *rakf protected*
       <br> - protect systemCP with RAKF FACILITY BRXCPAUTH READ
       <br> + DOCU: HERCULES OPTIONS 
 + [ ] DOKU MVSVAR (CP STUFF)  
