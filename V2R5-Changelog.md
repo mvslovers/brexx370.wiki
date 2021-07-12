@@ -21,6 +21,7 @@
 - [x] `MVSVAR(SYSNJVER)` - check NJE level
 
 ### TODO
+- [ ] implement internal RAKF check that is using env->flag4, to avoid messing console messages
 - [ ] implement writing SMF type 242 records and start & end of BREXX 
         <br>start: TIME('L'); USERID; EXECNAME; 
         <br>end:   TIME('L'); USERID; EXECNAME; INSTRUCTION COUNT;   
