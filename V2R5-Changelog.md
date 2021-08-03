@@ -23,12 +23,11 @@
 ### TODO
 - [ ] implement internal RAKF check that is using env->flag4, to avoid messing console messages
 - [ ] implement writing SMF type 242 records and start & end of BREXX 
-        <br>start: TIME('L'); USERID; EXECNAME; 
-        <br>end:   TIME('L'); USERID; EXECNAME; INSTRUCTION COUNT;   
-- [ ] implement `ADDRESS COMMAND "CP ...`, to interact with the underlying CP (VM/CP or HERCULES) -- **_rakf protected_**
+      Use sub records for START, LOAD, END
+- [ ] implement `ADDRESS COMMAND "CP ...`, to interact with the underlying CP (VM/CP or HERCULES) -- **_rakf protected_ by will**
       <br> - protect systemCP with RAKF FACILITY BRXCPAUTH READ
       <br> + DOCU: HERCULES OPTIONS 
-+ [ ] DOKU MVSVAR (CP STUFF)  
++ [ ] DOKU SYSVAR (CP STUFF)  
 - [ ] check functions needed to be protected
 + [ ] change build process to ship authorized version only
 
@@ -36,4 +35,3 @@
 
 - [ ] change `CONSOLE()` to `ADDRESS CONSOLE`
 - [ ] change build process; ideas: xmi vs aws; build from git; missing build steps (research);
-- [ ] rework of mtt/fss automatic update to use ECB
