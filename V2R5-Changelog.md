@@ -1,6 +1,7 @@
 ### DONE
 
 - [x] FSS automatic update feature
+- [X] Writing SMF type 242 records at start, load and end of BREXX 
 - [x] `ADDRESS ISPEXEC`  - interface to Wally´s ISPF 
 - [x] `ENQ()`, `DEQ()`   - handle MVS enqueues
 - [x] `PUTSMF()`         - write raw data to sms record -- **_rakf protected_**
@@ -22,8 +23,6 @@
 
 ### TODO
 - [ ] implement internal RAKF check that is using env->flag4, to avoid messing console messages
-- [ ] implement writing SMF type 242 records and start & end of BREXX 
-      Use sub records for START, LOAD, END
 - [ ] implement `ADDRESS COMMAND "CP ...`, to interact with the underlying CP (VM/CP or HERCULES) -- **_rakf protected_ by will**
       <br> - protect systemCP with RAKF FACILITY BRXCPAUTH READ
       <br> + DOCU: HERCULES OPTIONS 
