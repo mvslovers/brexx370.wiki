@@ -3,6 +3,7 @@
 - [x] FSS automatic update feature
 - [X] Writing SMF type 242 records at start, load and end of BREXX 
 - [x] `ADDRESS ISPEXEC`  - interface to Wally´s ISPF 
+- [x] `ADDRESS COMMAND`  - interface to the underlying CP (VM/CP or HERCULES) e.g. "CP xxx"
 - [x] `ENQ()`, `DEQ()`   - handle MVS enqueues
 - [x] `PUTSMF()`         - write raw data to sms record -- **_rakf protected_**
 - [x] `CONSOLE()`        - executes console commands    -- **_rakf protected_**
@@ -22,15 +23,6 @@
 - [x] `MVSVAR(SYSNJVER)` - check NJE level
 
 ### TODO
-- [ ] implement internal RAKF check that is using env->flag4, to avoid messing console messages
-- [ ] implement `ADDRESS COMMAND "CP ...`, to interact with the underlying CP (VM/CP or HERCULES) -- **_rakf protected_ by will**
-      <br> - protect systemCP with RAKF FACILITY BRXCPAUTH READ
-      <br> + DOCU: HERCULES OPTIONS 
-+ [ ] DOKU SYSVAR (CP STUFF)  
-- [ ] check functions needed to be protected
-+ [ ] change build process to ship authorized version only
-
-### OPEN MINDED
-
 - [ ] change `CONSOLE()` to `ADDRESS CONSOLE`
-- [ ] change build process; ideas: xmi vs aws; build from git; missing build steps (research);
+- [ ] straighten the build process
+
