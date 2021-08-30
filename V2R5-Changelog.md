@@ -4,10 +4,10 @@
 - [X] Writing SMF type 242 records at start, load and end of BREXX 
 - [x] `ADDRESS ISPEXEC`  - interface to Wally´s ISPF 
 - [x] `ADDRESS COMMAND`  - interface to the underlying CP (VM/CP or HERCULES) e.g. "CP xxx"
+- [x] `ADDRESS CONSOLE`  - interface to the MVS system console
 - [x] `ENQ()`, `DEQ()`   - handle MVS enqueues
-- [x] `PUTSMF()`         - write raw data to sms record -- **_rakf protected_**
-- [x] `CONSOLE()`        - executes console commands    -- **_rakf protected_**
-- [x] `MTT()`            - read master trace table      -- **_rakf protected_**
+- [x] `PUTSMF()`         - write raw data to sms record 
+- [x] `MTT()`            - read master trace table      
 - [x] `OUTTRAP()`        - capture output from tso
 - [x] `RACCHECK()`       - check RAKF profiles 
 - [x] `ÌMPORT(FQDSN)`    - explicit import procedure from a full qualified dataset name
@@ -23,6 +23,6 @@
 - [x] `MVSVAR(SYSNJVER)` - check NJE level
 
 ### TODO
-- [ ] change `CONSOLE()` to `ADDRESS CONSOLE`
+- [ ] all the RAKF stuff must be reviewed prior release
 - [ ] straighten the build process
 
